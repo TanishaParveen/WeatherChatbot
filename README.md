@@ -16,29 +16,7 @@ A simple web-based weather chatbot that provides current weather information for
 - pip (Python package manager)
 - Web browser with JavaScript enabled
 
-## 🚀 Installation
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/weather-chatbot.git
-   cd weather-chatbot
-   ```
-
-2. **Create a virtual environment (recommended)**
-   ```bash
-   # On Windows
-   python -m venv venv
-   .\venv\Scripts\activate
-
-   # On macOS/Linux
-   python3 -m venv venv
-   source venv/bin/activate
-   ```
-
-3. **Install dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
 
 ## 🏃‍♂️ Running the Application
 
